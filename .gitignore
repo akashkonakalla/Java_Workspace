@@ -1,4 +1,13 @@
+# Eclipse workspace
 .metadata/
-bin/
 .settings/
+Servers/
+
+# Java compiled files
+bin/
 *.class
+
+# Build directories
+target/
+build/
+out/
